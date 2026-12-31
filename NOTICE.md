@@ -1,16 +1,14 @@
-# Third-party notices
+# Credits
 
-iarmony is an independent project. Development and experiments have drawn on the following projects; this list is not a bill of materials for a released build.
+Thanks to the developers of the following projects used or referenced during development.
 
 | Project | License |
 | --- | --- |
 | [iDroid](https://github.com/tiann/iDroid) | GPL-3.0-or-later |
 | [HiSH](https://github.com/harmoninux/HiSH) | MIT |
-| [QEMU for HarmonyOS](https://github.com/harmoninux/qemu) | GPLv2; component-specific terms apply |
+| [QEMU for HarmonyOS](https://github.com/harmoninux/qemu) | GPLv2 and component-specific licenses |
 | [Linux](https://www.kernel.org/) | GPL-2.0-only, with file-specific exceptions |
 | [VIXL](https://github.com/Linaro/vixl) | BSD |
-| [Unicorn](https://github.com/unicorn-engine/unicorn) | Upstream licensing terms; used in earlier validation |
+| [Unicorn](https://github.com/unicorn-engine/unicorn) | Upstream license terms |
 
-The authors of each upstream project retain copyright in their work. Any future release must include the applicable third-party notices, license texts and corresponding source where required. This repository currently distributes documentation only.
-
-Apple and Huawei trademarks are acknowledged for identification purposes; no affiliation or endorsement is implied.
+Copyright and licensing remain with the respective authors. iOS and HarmonyOS are trademarks of their respective owners.
