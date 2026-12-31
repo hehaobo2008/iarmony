@@ -2,8 +2,8 @@
 
 ## Issues
 
-For compatibility reports, include the device model, OS version, expected behavior and observed result. Remove personal information and credentials from attachments. Report sensitive security findings privately rather than in a public issue.
+Include the device model, OS version, steps to reproduce, and observed behavior. Use private reporting for sensitive security findings.
 
-## License
+## Contributions
 
-Contributions must be compatible with GPL-3.0-or-later, retain upstream copyright notices and be material you have the right to distribute. Proprietary firmware and protection-bypass code are not accepted.
+Keep copyright and license notices, use GPL-3.0-compatible material you have the right to distribute, and preserve platform security controls.
