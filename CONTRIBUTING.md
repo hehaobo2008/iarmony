@@ -1,9 +1,9 @@
 # Contributing
 
-The repository currently hosts documentation only. Corrections to project documentation, licensing information and attribution are welcome.
+## Issues
 
-For compatibility reports, include the device model, system version, observed behavior and reproducible observations. Keep personal information and credentials out of reports.
+For compatibility reports, include the device model, OS version, expected behavior and observed result. Remove personal information and credentials from attachments. Report sensitive security findings privately rather than in a public issue.
 
-Only submit material you have the right to distribute. Do not upload proprietary firmware, confidential data or code that bypasses protection mechanisms.
+## License
 
-See [SECURITY.md](SECURITY.md) for security-related reports.
+Contributions must be compatible with GPL-3.0-or-later, retain upstream copyright notices and be material you have the right to distribute. Proprietary firmware and protection-bypass code are not accepted.
